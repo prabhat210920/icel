@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+*.egg
+
+# Virtual environment
+icelenv/
+
+# Django stuff
+db.sqlite3
+*.log
+staticfiles/
+media/
+
+
+# IDE/editor files
+.vscode/
+.idea/
+*.swp
+
+
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Other files
+icel_code_snippet.txt
